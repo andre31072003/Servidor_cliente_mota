@@ -1,0 +1,5 @@
+TarefaId,Descricao,Estado,ClienteId
+SC_T1,Definicao da rota da zona 1,Nao alocado,
+SC_T2,Definicao da rota da zona 2,Concluido,Cl_06
+SC_T3,Entrega na casa 3,Nao alocado,
+SC_T4,Entrega na casa 4,Nao alocado,

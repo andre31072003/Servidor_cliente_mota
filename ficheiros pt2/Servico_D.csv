@@ -1,0 +1,5 @@
+TarefaId,Descricao,Estado,ClienteId
+SD_T1,Entrega de pizza na casa 1,Nao alocado,
+SD_T2,Entrega de pizza na casa 2,Nao alocado,
+SD_T3,Entrega de pizza na casa 3,Nao alocado,
+SD_T4,Entrega de pizza na casa 4,Concluido,Cl_08

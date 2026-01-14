@@ -1,0 +1,5 @@
+TarefaId,Descricao,Estado,ClienteId
+SB_T1,Ronda na zona 1,Concluido,Cl_04
+SB_T2,Ronda na zona 2,Concluido,Cl_05
+SB_T3,Intervencao na zona 3,Nao alocado,
+SB_T4,Intervencao na zona 4,Nao alocado,

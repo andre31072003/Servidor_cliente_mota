@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Projeto_Sistemas_2.props" />
+</Project>

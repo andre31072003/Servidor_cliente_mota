@@ -1,0 +1,15 @@
+TarefaId,Descricao,Estado,ClienteId
+SA_T1,Ronda na zona 1 da cidade,Concluido,Cl_01
+SA_T2,Ronda na zona 2 da cidade,Concluido,Cl_01
+SA_T3,Ronda na zona 3 da cidade,Concluido,Cl_01
+SA_T4,Verificar vegetacao na zona dos passadicoos do Corgo,Concluido,Cl_01
+SA_T5,Verificar Arvores da Praca Diogo Cao,Concluido,Cl_11
+SA_T6,Testee,Nao alocado,
+SA_T7,teste3,Nao alocado,
+SA_T8,Ir ao cinema,Nao alocado,
+SA_T9,Brownies,Nao alocado,
+SA_T_10,BK,Nao alocado,
+SA_T11,McDonalds,Nao alocado,
+SA_T_12,KFC,Nao alocado,
+SA_T13,TacoBell,Concluido,Cl_01
+SA_T14,Vitaminas,Concluido,Cl_01

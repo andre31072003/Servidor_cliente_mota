@@ -1,0 +1,96 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcServiceExample";
+
+service TaskService {
+    rpc AuthenticateUser(UserCredentials) returns (AuthReply);
+    rpc AuthenticateAdmin(AdminCredentials) returns (AuthReply);
+    rpc GetTasks(UsernameRequest) returns (TasksReply);
+    rpc AllocateTask(TaskRequest) returns (TaskResponse);
+    rpc CompleteTask(TaskRequest) returns (TaskResponse);
+    rpc DisassociateService(UsernameRequest) returns (TaskResponse);
+    rpc AssociateService(ServiceRequest) returns (TaskResponse);
+    rpc ListServiceInfo(UsernameRequest) returns (ServiceInfoReply);
+    rpc AddNewTask(TaskDescription) returns (TaskResponse);
+    rpc RemoveTask(TaskRequest) returns (TaskResponse);
+    rpc UpdateTaskInfo(TaskUpdateRequest) returns (TaskResponse);
+    rpc AddMotoToService(MotoRequest) returns (TaskResponse);
+    rpc AddMotoToTask(MotoTaskRequest) returns (TaskResponse);
+}
+
+message UserCredentials {
+    string username = 1;
+    string password = 2;
+}
+
+message AdminCredentials {
+    string username = 1;
+    string password = 2;
+}
+
+message UsernameRequest {
+    string username = 1;
+}
+
+message ServiceRequest {
+    string username = 1;
+    string serviceId = 2;
+}
+
+message TaskRequest {
+    string username = 1;
+    string taskId = 2;
+}
+
+message TaskDescription {
+    string username = 1;
+    string description = 2;
+}
+
+message TaskUpdateRequest {
+    string username = 1;
+    string taskId = 2;
+    string newDescription = 3;
+}
+
+message MotoRequest {
+    string serviceId = 1;
+    string motoId = 2;
+}
+
+message MotoTaskRequest {
+    string serviceId = 1;
+    string taskId = 2;
+    string motoId = 3;
+}
+
+message InitialAuthRequest {
+    string userType = 1;
+}
+
+message InitialAuthReply {
+    bool success = 1;
+    string message = 2;
+}
+
+message AuthReply {
+    bool success = 1;
+    string message = 2;
+}
+
+message TaskResponse {
+    string message = 1;
+}
+
+message ServiceInfoReply {
+    repeated string tasks = 1;
+}
+
+message TaskInfo {
+    string tarefaId = 1;
+    string descricao = 2;
+}
+
+message TasksReply {
+    repeated TaskInfo taskList = 1;
+}

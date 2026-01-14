@@ -1,0 +1,13 @@
+ClienteId,ServicoId,Password,MotaId
+Cl_01,Servico_A,Cl_01,Mota1
+Cl_02,Servico_A,Cl_02,Mota2
+Cl_03,Servico_A,Cl_03,Mota3
+Cl_04,Servico_B,Cl_04,Mota4
+Cl_05,Servico_B,Cl_05,
+Cl_06,Servico_C,Cl_06,
+Cl_07,Servico_B,Cl_07,
+Cl_08,Servico_D,Cl_08,
+Cl_10,Servico_A,Cl_10,
+Cl_11,Servico_A,Cl_11,
+Cl_12,Servico_A,Cl_12,
+Cl_13,Servico_A,Cl_13,
